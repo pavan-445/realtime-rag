@@ -14,10 +14,9 @@ can see the real-time behavior end to end. Add an API key for real model
 output. Nothing about the architecture changes.
 
 ```bash
-# backend
-cd backend
-pip install -r requirements.txt
-uvicorn app:app --reload           # http://127.0.0.1:8000
+# backend: run from the PROJECT ROOT, not from inside backend/
+pip install -r backend/requirements.txt
+uvicorn backend.app:app --reload   # http://127.0.0.1:8000
 
 # frontend (new terminal)
 cd frontend
